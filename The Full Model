@@ -1,0 +1,62 @@
+# General Business Risk Model – Horizon Tech Ltd.
+
+## 1. Introduction
+This project presents a **general business risk model** for **Horizon Tech Ltd.**, a fictional mid-sized software solutions company based in London.
+
+The purpose is to create a structured framework to **identify, evaluate, and manage risks** across operational, financial, strategic, cybersecurity, and compliance domains.
+
+---
+
+## 2. Risk Categories
+
+| Category      | Description                                       |
+|---------------|---------------------------------------------------|
+| Operational   | Staff turnover, process failures, system downtime |
+| Financial     | Cash flow issues, invoicing errors, fraud        |
+| Strategic     | Competition, market shifts, reputation           |
+| Cybersecurity | Data breaches, phishing, system hacks            |
+| Compliance    | Regulatory violations, poor documentation        |
+
+---
+
+## 3. Risk Matrix
+
+| Risk ID | Risk Description                                | Category       | Likelihood | Impact | Risk Rating | Mitigation Strategy |
+|---------|------------------------------------------------|----------------|-----------|--------|-------------|------------------|
+| R1      | Key staff leave suddenly                        | Operational    | Medium    | High   | 12 (Amber) | Succession planning, cross-training, retention incentives |
+| R2      | Critical system downtime                        | Operational    | Medium    | High   | 12 (Amber) | Scheduled maintenance, backup systems, monitoring alerts |
+| R3      | Inaccurate financial reporting                  | Financial      | Low       | High   | 8 (Amber)  | Dual sign-off, regular audits, automated checks |
+| R4      | Cash flow shortage due to delayed payments     | Financial      | Medium    | Medium | 9 (Amber)  | Forecasting, credit checks, reserve funds |
+| R5      | Loss of proprietary client data                | Cybersecurity  | High      | High   | 20 (Red)   | Multi-factor authentication, staff training, incident response plan |
+| R6      | Failure to comply with software licensing regulations | Compliance | Medium | Medium | 9 (Amber)  | License audits, staff awareness, documentation processes |
+| R7      | Negative media attention or reputation damage  | Strategic      | Medium    | High   | 12 (Amber) | Crisis communication plan, proactive client engagement |
+
+---
+
+## 4. Methodology
+1. **Risk Identification:** Reviewed common operational, financial, strategic, cybersecurity, and compliance risks.
+2. **Risk Evaluation:** Likelihood × impact scoring (1–5 scale).
+3. **Prioritisation:** Risk rating = Likelihood × Impact; Red (High), Amber (Medium), Green (Low).
+4. **Mitigation Planning:** Developed practical controls for each risk.
+5. **Monitoring & Review:** Established ongoing review cycles and responsible owners for each category.
+
+---
+
+## 5. Monitoring & Review Framework
+- **Quarterly risk reviews** with senior management.
+- **Automated alerts** for operational and cybersecurity risks.
+- **Audit cycles** for financial and compliance risks.
+- **Documented mitigation actions** tracked via internal dashboards.
+
+---
+
+## 6. Reflection
+This project was created as a **personal learning exercise** to develop a student-level risk model for a fictional company.
+
+**Key learning outcomes:**
+- Translating broad business risks into a structured risk matrix.
+- Linking operational, financial, compliance, strategic, and cybersecurity risks.
+- Designing mitigation strategies that are **realistic for a mid-sized firm**.
+- Understanding the importance of **continuous monitoring and ownership**.
+
+While based on a fictional company, this exercise strengthened my ability to think systematically about risk and communicate it clearly.
