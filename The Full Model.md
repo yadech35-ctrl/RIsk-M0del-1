@@ -1,8 +1,10 @@
+# Full Risk Model
+## Introduction
 This project presents a general business risk model for Horizon Tech Ltd., a fictional mid-sized software solutions company in London.
 
 The purpose is to create a structured framework to identify, evaluate, and manage risks across operational, financial, strategic, cybersecurity, and compliance domains.
 
-Risk Categories
+## Risk Categories
 
 | Category      | Description                                       |
 | ------------- | ------------------------------------------------- |
@@ -12,7 +14,7 @@ Risk Categories
 | Cybersecurity | Data breaches, phishing, system hacks             |
 | Compliance    | Regulatory violations, poor documentation         |
 
-Risk Matrix
+## Risk Matrix
 
 | Risk ID | Risk Description                                      | Category      | Likelihood | Impact | Risk Rating |
 | ------- | ----------------------------------------------------- | ------------- | ---------- | ------ | ----------- |
@@ -24,7 +26,7 @@ Risk Matrix
 | R6      | Failure to comply with software licensing regulations | Compliance    | Medium     | Medium | 9 (Amber)   |
 | R7      | Negative media attention or reputation damage         | Strategic     | Medium     | High   | 12 (Amber)  |
 
-Mitigation Strategies
+## Mitigation Strategies
 
 R1 – Staff turnover: Succession planning, cross-training, retention incentives
 
@@ -40,7 +42,7 @@ R6 – Licensing compliance: License audits, staff awareness, documentation proc
 
 R7 – Reputation damage: Crisis communication plan, proactive client engagement
 
-Monitoring & Review Framework
+## Monitoring & Review Framework
 
 Quarterly risk reviews with senior management
 
@@ -50,7 +52,7 @@ Audit cycles for financial and compliance risks
 
 Documented mitigation actions tracked via internal dashboards
 
-. Reflection
+## Reflection
 
 This project was created as a personal learning exercise to develop a student-level risk model for a fictional company.
 
